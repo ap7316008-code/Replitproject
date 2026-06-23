@@ -1,0 +1,44 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "GBHZvipxDbd6HWMUWsta_"
+uri = "file://artifacts/fdh-clinic/public/images/about-clinic.png"
+type = "image"
+title = "serene modern clinic interior"
+
+[[generated]]
+id = "sqPvuQvW29IqSZ_rmKQsk"
+uri = "file://artifacts/fdh-clinic/public/images/gallery-1.png"
+type = "image"
+title = "doctor patient interaction"
+
+[[generated]]
+id = "DIQzq7bgIqf2y82gTiMbM"
+uri = "file://artifacts/fdh-clinic/public/images/gallery-2.png"
+type = "image"
+title = "modern medical equipment"
+
+[[generated]]
+id = "dpTjLsJ9nEzAJcCfGMRO-"
+uri = "file://artifacts/fdh-clinic/public/images/gallery-3.png"
+type = "image"
+title = "clinic reception area"
+
+[[generated]]
+id = "5UTmEHgS1DFuHXqrfNhG1"
+uri = "file://artifacts/fdh-clinic/public/images/gallery-4.png"
+type = "image"
+title = "doctor examining patient"
+
+[[generated]]
+id = "OWRJ-eWPzvtEvkfor0ZJz"
+uri = "file://artifacts/fdh-clinic/public/images/gallery-5.png"
+type = "image"
+title = "clinic waiting lounge"
+
+[[generated]]
+id = "dueNgg9j-6p3rhQAEx7mT"
+uri = "file://artifacts/fdh-clinic/public/images/gallery-6.png"
+type = "image"
+title = "medical consultation room"

@@ -1,0 +1,197 @@
+Build a premium, modern, highly professional healthcare website for "FDH Clinic" located in Kathmandu, Nepal.
+
+Business Information:
+
+* Clinic Name: FDH Clinic
+* Location: Kathmandu 44600, Nepal
+* Phone: +977 9847649625
+* WhatsApp: +977 9847649625
+* Email: [fdhclinic@gmail.com](mailto:fdhclinic@gmail.com)
+* Facebook: https://www.facebook.com/fdhclinic
+* YouTube: https://youtube.com/@drkurtmd
+* Google Maps Location: FDH Clinic
+
+Tech Stack:
+
+* React.js
+* Tailwind CSS
+* Framer Motion
+* Lucide React Icons
+* Responsive Design
+* Modern SEO Structure
+
+Design Requirements:
+Create an ultra-modern, premium healthcare website with a clean medical aesthetic. The website should feel like a high-end private clinic and immediately build trust and credibility.
+
+Color Palette:
+
+* Primary: Medical Blue (#0EA5E9)
+* Secondary: Deep Navy (#0F172A)
+* Accent: Cyan (#06B6D4)
+* Background: White (#FFFFFF)
+* Light Gray Sections (#F8FAFC)
+
+UI/UX Requirements:
+
+* Modern premium healthcare design
+* Glassmorphism effects
+* Soft shadows
+* Rounded corners
+* Smooth transitions
+* Premium typography
+* Fully responsive on mobile, tablet, and desktop
+* Excellent accessibility
+* Fast loading performance
+
+Homepage Structure:
+
+1. Premium Navigation Bar
+
+* Sticky navbar
+* Transparent to solid on scroll
+* Smooth animations
+* Logo placeholder
+* Home
+* About
+* Services
+* Contact
+* WhatsApp CTA button
+* Appointment button
+
+2. Hero Section
+
+* Full viewport height
+* Professional healthcare imagery
+* Animated floating medical elements
+* Headline:
+  "Your Health, Our Priority"
+* Subheadline:
+  "Professional healthcare services in Kathmandu with compassionate care and modern medical solutions."
+* CTA Buttons:
+
+  * Book Appointment
+  * Contact Us
+* Animated statistics
+* Scroll indicator
+
+3. Trust Indicators Section
+
+* Professional service
+* Patient-focused care
+* Experienced healthcare support
+* Modern medical approach
+* Animated icons and counters
+
+4. About FDH Clinic
+
+* Modern split layout
+* Clinic introduction
+* Mission statement
+* Vision statement
+* Professional healthcare presentation
+* Animated image section
+
+5. Services Section
+   Create elegant service cards with hover effects and animations.
+
+Example Services:
+
+* General Consultation
+* Family Healthcare
+* Health Checkups
+* Preventive Care
+* Medical Advice
+* Patient Support
+
+Each card should:
+
+* Have modern icons
+* Smooth hover animation
+* Glass effect
+* Learn More button
+
+6. Why Choose FDH Clinic
+   Modern feature cards with icons:
+
+* Experienced Care
+* Patient-Centered Approach
+* Professional Service
+* Convenient Location
+* Trusted Healthcare
+* Quality Treatment
+
+7. Appointment Section
+   Beautiful booking form:
+
+* Full Name
+* Phone Number
+* Email
+* Preferred Date
+* Message
+* Modern validation
+* Success animation
+
+8. Testimonials Section
+
+* Auto-sliding testimonials
+* Professional patient review cards
+* Star ratings
+* Glassmorphism design
+
+9. Gallery Section
+
+* Modern image gallery
+* Hover zoom effects
+* Lightbox functionality
+* Responsive masonry layout
+
+10. Contact Section
+    Display:
+
+* FDH Clinic
+* Kathmandu 44600
+* Phone: +977 9847649625
+* Email: [fdhclinic@gmail.com](mailto:fdhclinic@gmail.com)
+* Facebook link
+* YouTube link
+* WhatsApp button
+* Embedded Google Map
+
+11. Footer
+    Modern premium footer:
+
+* Clinic information
+* Quick links
+* Contact information
+* Social media links
+* Copyright notice
+
+Animations:
+
+* Framer Motion throughout website
+* Fade-up animations
+* Stagger animations
+* Smooth page transitions
+* Hover micro-interactions
+* Floating elements
+* Animated counters
+* Scroll-triggered effects
+* Parallax sections
+* Modern loading animations
+
+Advanced Features:
+
+* Dark Mode Toggle
+* SEO Optimized
+* Mobile-First Design
+* Lazy Loading
+* Optimized Images
+* Fast Performance
+* Accessibility Standards
+* Smooth Scrolling
+* Scroll Progress Indicator
+* Floating WhatsApp Button
+* Back To Top Button
+
+Overall Goal:
+Create a website that looks comparable to a premium private hospital or luxury healthcare clinic. The design should be elegant, trustworthy, modern, conversion-focused, and visually impressive with high-quality animations and outstanding user experience.
